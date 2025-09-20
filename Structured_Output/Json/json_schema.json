@@ -1,0 +1,17 @@
+{
+  "title": "Student",
+  "description": "A student object",
+  "type": "object",
+  "properties": {
+    "answer": {
+      "type": "string",
+      "description": "The answer to the question"
+    },
+    "question": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard"],
+      "description": "The question being asked ranks it"
+    }
+  }
+
+}
